@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/img4"
+    tools:context=".AjouterActe">
+
+    <TextView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="#2C817F7F"
+        android:fontFamily="@font/condiment"
+        android:shadowDx="-2"
+        android:text="créer votre acte pour mon association"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+        android:textColor="#303A70"
+        android:textSize="25dp" />
+
+    <EditText
+        android:id="@+id/edit_reference"
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="180dp"
+        android:background="@drawable/edit_round"
+        android:hint="Réference"
+        android:inputType="text"
+        android:paddingLeft="10dp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edit_status"
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="250dp"
+        android:background="@drawable/edit_round"
+        android:hint="Status"
+        android:inputType="text"
+        android:paddingLeft="10dp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_ajoutacte"
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="320dp"
+        android:background="@drawable/button_round"
+        android:paddingLeft="3dp"
+        android:text="Ajouter votre acte"
+        android:textColor="#9E9E9E"
+        android:textStyle="bold"
+
+        />
+</RelativeLayout>
